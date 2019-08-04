@@ -1,0 +1,42 @@
+Welcome to the BFO-Attributes-DLC wiki!
+
+# BFO TERMS
+* entity
+* continuant
+* dependent continuant
+* generically dependent continuant
+* specifically_dependent_continuant
+* quality
+* realizable entity
+* disposition
+* function
+* role
+* independent continuant
+* fiat object part
+* object
+* object aggregate
+* object boundary
+* site
+* spatial region
+* one dimensional region
+* two dimensional region
+* three dimensional region
+* zero dimensional region
+* occurrent
+* processual entity
+* fiat process part
+* process
+* process aggregate
+* process boundary
+* processual content
+* spatiotemporal region
+* connected spatiotemporal region
+* spatiotemporal instant
+* spatiotemporal interval
+* scattered spatiotemporal region
+* temporal region
+* connected temporal region
+* temporal instant
+* temporal interval
+* scattered temporal region
+
