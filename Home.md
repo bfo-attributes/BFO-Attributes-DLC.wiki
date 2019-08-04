@@ -34,7 +34,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * spatiotemporal instant
 * spatiotemporal interval
 * scattered spatiotemporal region
-* temporal region
+* [temporal region](/Skreen5hot/BFO-Attributes-DLC/wiki/Temporal-Region)
 * connected temporal region
 * temporal instant
 * temporal interval
