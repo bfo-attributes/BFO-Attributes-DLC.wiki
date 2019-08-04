@@ -17,7 +17,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * object aggregate
 * object boundary
 * site
-* spatial region
+* [spatial region](/Skreen5hot/BFO-Attributes-DLC/wiki/Spatial-Region)
 * one dimensional region
 * two dimensional region
 * three dimensional region
