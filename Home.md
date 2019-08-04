@@ -2,7 +2,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 
 # BFO TERMS
 * [entity](/Skreen5hot/BFO-Attributes-DLC/wiki/entity)
-* continuant
+* [continuant](/Skreen5hot/BFO-Attributes-DLC/wiki/Continuant)
 * dependent continuant
 * generically dependent continuant
 * specifically_dependent_continuant
