@@ -19,7 +19,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * site
 * [spatial region](/Skreen5hot/BFO-Attributes-DLC/wiki/Spatial-Region)
 * one dimensional region
-* two dimensional region
+* [two-dimensional region](/Skreen5hot/BFO-Attributes-DLC/wiki/Two-Dimensional-Spatial-Region)
 * three dimensional region
 * zero dimensional region
 * [occurrent](/Skreen5hot/BFO-Attributes-DLC/wiki/Occurrent)
