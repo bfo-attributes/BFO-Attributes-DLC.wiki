@@ -7,3 +7,5 @@ _All instances of continuant [snap:Continuant] are spatial entities, that is, th
 * parts of the sum total of all space in the universe
 * the sum total of all space in the universe
 ## Attributes
+has_volume
+Volume: A measure of how much there is or how many there are of something that you can quantify.
