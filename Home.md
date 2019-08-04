@@ -22,7 +22,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * two dimensional region
 * three dimensional region
 * zero dimensional region
-* occurrent
+* [occurrent](/Skreen5hot/BFO-Attributes-DLC/wiki/Occurrent)
 * processual entity
 * fiat process part
 * process
