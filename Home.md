@@ -4,7 +4,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [entity](/Skreen5hot/BFO-Attributes-DLC/wiki/entity)
 * [continuant](/Skreen5hot/BFO-Attributes-DLC/wiki/Continuant)
 * [dependent continuant](/Skreen5hot/BFO-Attributes-DLC/wiki/Dependent-Continuant)
-* generically dependent continuant
+* [generically dependent continuant](/Skreen5hot/BFO-Attributes-DLC/wiki/Generically-Dependent-Continuant)
 * specifically_dependent_continuant
 * quality
 * realizable entity
