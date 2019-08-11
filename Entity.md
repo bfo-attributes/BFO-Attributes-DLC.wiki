@@ -9,4 +9,5 @@ An entity is anything that exists or has existed or will exist.
 * your body mass index
 ## Attributes
 has_is_a
+
 Is a: Being
