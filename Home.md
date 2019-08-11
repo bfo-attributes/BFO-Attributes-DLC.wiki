@@ -18,7 +18,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [object](/bfo-attributes/BFO-Attributes-DLC/wiki/Object)
 * [object aggregate](/bfo-attributes/BFO-Attributes-DLC/wiki/Object-Aggregate)
 * [object boundary](/bfo-attributes/BFO-Attributes-DLC/wiki/Object-Boundary)
-* site
+* [site](/bfo-attributes/BFO-Attributes-DLC/wiki/Site)
 * [spatial region](/bfo-attributes/BFO-Attributes-DLC/wiki/Spatial-Region)
 * one dimensional region
 * [two-dimensional region](/bfo-attributes/BFO-Attributes-DLC/wiki/Two-Dimensional-Spatial-Region)
