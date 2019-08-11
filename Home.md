@@ -16,7 +16,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [independent continuant](/bfo-attributes/BFO-Attributes-DLC/wiki/Independent-Continuant)
 * [fiat object part](/bfo-attributes/BFO-Attributes-DLC/wiki/Fiat-Object-Part)
 * [object](/bfo-attributes/BFO-Attributes-DLC/wiki/Object)
-* object aggregate
+* [object aggregate](/bfo-attributes/BFO-Attributes-DLC/wiki/Object-Aggregate)
 * object boundary
 * site
 * [spatial region](/bfo-attributes/BFO-Attributes-DLC/wiki/Spatial-Region)
