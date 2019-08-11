@@ -8,7 +8,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [generically dependent continuant](/bfo-attributes/BFO-Attributes-DLC/wiki/Generically-Dependent-Continuant)
 * [specifically dependent continuant](/bfo-attributes/BFO-Attributes-DLC/wiki/Specifically-Dependent-Continuant)
 * [quality](/bfo-attributes/BFO-Attributes-DLC/wiki/Quality)
-* [realizable entity](/BFO-Attributes-DLC/wiki/Realizable-Entity)
+* [realizable entity](/bfo-attributes/BFO-Attributes-DLC/wiki/Realizable-Entity)
 * disposition
 * function
 * role
