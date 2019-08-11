@@ -17,7 +17,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [fiat object part](/bfo-attributes/BFO-Attributes-DLC/wiki/Fiat-Object-Part)
 * [object](/bfo-attributes/BFO-Attributes-DLC/wiki/Object)
 * [object aggregate](/bfo-attributes/BFO-Attributes-DLC/wiki/Object-Aggregate)
-* object boundary
+* [object boundary](/bfo-attributes/BFO-Attributes-DLC/wiki/Object-Boundary)
 * site
 * [spatial region](/bfo-attributes/BFO-Attributes-DLC/wiki/Spatial-Region)
 * one dimensional region
