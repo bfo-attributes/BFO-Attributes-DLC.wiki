@@ -2,6 +2,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 
 **Discussions on BFO Attributes can be found @[Attribute Discussions](/orgs/bfo-attributes/teams/attribute-discussions)**
 
+<img align="right" src="http://ontology.buffalo.edu/bfo/BFO2.png">
 # BFO TERMS
 * [entity](/bfo-attributes/BFO-Attributes-DLC/wiki/entity)
 * [continuant](/bfo-attributes/BFO-Attributes-DLC/wiki/Continuant)
