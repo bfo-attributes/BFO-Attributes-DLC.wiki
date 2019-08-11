@@ -11,7 +11,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [quality](/bfo-attributes/BFO-Attributes-DLC/wiki/Quality)
 * [realizable entity](/bfo-attributes/BFO-Attributes-DLC/wiki/Realizable-Entity)
 * [disposition](/bfo-attributes/BFO-Attributes-DLC/wiki/Disposition)
-* function
+* [function](/bfo-attributes/BFO-Attributes-DLC/wiki/Function)
 * role
 * independent continuant
 * fiat object part
