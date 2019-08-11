@@ -14,7 +14,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [function](/bfo-attributes/BFO-Attributes-DLC/wiki/Function)
 * [role](/bfo-attributes/BFO-Attributes-DLC/wiki/Role)
 * [independent continuant](/bfo-attributes/BFO-Attributes-DLC/wiki/Independent-Continuant)
-* fiat object part
+* [fiat object part](/bfo-attributes/BFO-Attributes-DLC/wiki/Fiat-Object-Part)
 * object
 * object aggregate
 * object boundary
