@@ -2,12 +2,12 @@ Welcome to the BFO-Attributes-DLC wiki!
 ### Discussions on BFO Attributes can be found @[Attribute Discussions](/orgs/bfo-attributes/teams/attribute-discussions)
 
 # BFO TERMS
-* [entity](/Skreen5hot/BFO-Attributes-DLC/wiki/entity)
-* [continuant](/Skreen5hot/BFO-Attributes-DLC/wiki/Continuant)
-* [dependent continuant](/Skreen5hot/BFO-Attributes-DLC/wiki/Dependent-Continuant)
-* [generically dependent continuant](/Skreen5hot/BFO-Attributes-DLC/wiki/Generically-Dependent-Continuant)
-* [specifically dependent continuant](/Skreen5hot/BFO-Attributes-DLC/wiki/Specifically-Dependent-Continuant)
-* quality
+* [entity](/bfo-attributes/BFO-Attributes-DLC/wiki/entity)
+* [continuant](/bfo-attributes/BFO-Attributes-DLC/wiki/Continuant)
+* [dependent continuant](/bfo-attributes/BFO-Attributes-DLC/wiki/Dependent-Continuant)
+* [generically dependent continuant](/bfo-attributes/BFO-Attributes-DLC/wiki/Generically-Dependent-Continuant)
+* [specifically dependent continuant](/bfo-attributes/BFO-Attributes-DLC/wiki/Specifically-Dependent-Continuant)
+* [quality](/bfo-attributes/BFO-Attributes-DLC/wiki/Quality)
 * realizable entity
 * disposition
 * function
@@ -18,12 +18,12 @@ Welcome to the BFO-Attributes-DLC wiki!
 * object aggregate
 * object boundary
 * site
-* [spatial region](/Skreen5hot/BFO-Attributes-DLC/wiki/Spatial-Region)
+* [spatial region](/bfo-attributes/BFO-Attributes-DLC/wiki/Spatial-Region)
 * one dimensional region
-* [two-dimensional region](/Skreen5hot/BFO-Attributes-DLC/wiki/Two-Dimensional-Spatial-Region)
+* [two-dimensional region](/bfo-attributes/BFO-Attributes-DLC/wiki/Two-Dimensional-Spatial-Region)
 * three dimensional region
 * zero dimensional region
-* [occurrent](/Skreen5hot/BFO-Attributes-DLC/wiki/Occurrent)
+* [occurrent](/bfo-attributes/BFO-Attributes-DLC/wiki/Occurrent)
 * processual entity
 * fiat process part
 * process
@@ -35,7 +35,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * spatiotemporal instant
 * spatiotemporal interval
 * scattered spatiotemporal region
-* [temporal region](/Skreen5hot/BFO-Attributes-DLC/wiki/Temporal-Region)
+* [temporal region](/bfo-attributes/BFO-Attributes-DLC/wiki/Temporal-Region)
 * connected temporal region
 * temporal instant
 * temporal interval
