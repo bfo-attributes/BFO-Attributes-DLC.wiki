@@ -12,7 +12,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [realizable entity](/bfo-attributes/BFO-Attributes-DLC/wiki/Realizable-Entity)
 * [disposition](/bfo-attributes/BFO-Attributes-DLC/wiki/Disposition)
 * [function](/bfo-attributes/BFO-Attributes-DLC/wiki/Function)
-* role
+* [role](/bfo-attributes/BFO-Attributes-DLC/wiki/Role)
 * independent continuant
 * fiat object part
 * object
