@@ -4,8 +4,8 @@ An independent continuant [snap:IndependentContinuant] that is a lower dimension
 
 Boundaries are theoretically difficult entities to account for, however the intuitive notion of a physical boundary as a surface of some sort (whether inside or outside of a thing) will generally serve as a good guide for the use of this universal.
 ### Examples
-the surface of the earth
-the surface of the skin
-the surface of the interior of the stomach
-the outer surface of a cell or cell wall
+* the surface of the earth
+* the surface of the skin
+* the surface of the interior of the stomach
+* the outer surface of a cell or cell wall
 ## Attributes
