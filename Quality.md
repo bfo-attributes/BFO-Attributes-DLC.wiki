@@ -8,4 +8,4 @@ A specifically dependent continuant [snap:SpecificallyDependentContinuant] that 
 * the ambient temperature of air
 * the color of a tomato
 * the weight of a chimpanzee
-### Attibutes
+### Attributes
