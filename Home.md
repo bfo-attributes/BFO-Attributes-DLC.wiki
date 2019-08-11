@@ -1,4 +1,5 @@
 Welcome to the BFO-Attributes-DLC wiki!
+Discussions on BFO Attributes can be found @[Attribute Discussions](/orgs/bfo-attributes/teams/attribute-discussions)
 
 # BFO TERMS
 * [entity](/Skreen5hot/BFO-Attributes-DLC/wiki/entity)
