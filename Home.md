@@ -1,5 +1,6 @@
 Welcome to the BFO-Attributes-DLC wiki!
-### Discussions on BFO Attributes can be found @[Attribute Discussions](/orgs/bfo-attributes/teams/attribute-discussions)
+
+**Discussions on BFO Attributes can be found @[Attribute Discussions](/orgs/bfo-attributes/teams/attribute-discussions)**
 
 # BFO TERMS
 * [entity](/bfo-attributes/BFO-Attributes-DLC/wiki/entity)
@@ -9,7 +10,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [specifically dependent continuant](/bfo-attributes/BFO-Attributes-DLC/wiki/Specifically-Dependent-Continuant)
 * [quality](/bfo-attributes/BFO-Attributes-DLC/wiki/Quality)
 * [realizable entity](/bfo-attributes/BFO-Attributes-DLC/wiki/Realizable-Entity)
-* disposition
+* [disposition](/bfo-attributes/BFO-Attributes-DLC/wiki/Disposition)
 * function
 * role
 * independent continuant
