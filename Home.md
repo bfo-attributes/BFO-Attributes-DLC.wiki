@@ -42,4 +42,3 @@ Welcome to the BFO-Attributes-DLC wiki!
 * temporal instant
 * temporal interval
 * scattered temporal region
-<img align="right" src="http://ontology.buffalo.edu/bfo/BFO2.png">
