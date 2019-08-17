@@ -24,7 +24,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [one dimensional region](/bfo-attributes/BFO-Attributes-DLC/wiki/One-Dimensional-Region)
 * [two-dimensional region](/bfo-attributes/BFO-Attributes-DLC/wiki/Two-Dimensional-Spatial-Region)
 * [three dimensional region](/bfo-attributes/BFO-Attributes-DLC/wiki/Three-Dimensional-Region)
-* zero dimensional region
+* [zero dimensional region](/bfo-attributes/BFO-Attributes-DLC/wiki/Zero-Dimensional-Region)
 * [occurrent](/bfo-attributes/BFO-Attributes-DLC/wiki/Occurrent)
 * processual entity
 * fiat process part
