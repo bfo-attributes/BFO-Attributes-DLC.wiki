@@ -40,5 +40,5 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [temporal region](/bfo-attributes/BFO-Attributes-DLC/wiki/Temporal-Region)
 * [connected temporal region](/bfo-attributes/BFO-Attributes-DLC/wiki/Connected-Temporal-Region)
 * [temporal instant](/bfo-attributes/BFO-Attributes-DLC/wiki/Temporal-Instant)
-* temporal interval
+* [temporal interval](/bfo-attributes/BFO-Attributes-DLC/wiki/Temporal-Interval)
 * scattered temporal region
