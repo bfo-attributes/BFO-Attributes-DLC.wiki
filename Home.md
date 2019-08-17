@@ -29,7 +29,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [processual entity](/bfo-attributes/BFO-Attributes-DLC/wiki/Processual-Entity)
 * [fiat process part](/bfo-attributes/BFO-Attributes-DLC/wiki/Fiat-Process-Part)
 * [process](/bfo-attributes/BFO-Attributes-DLC/wiki/Process)
-* process aggregate
+* [process aggregate](/bfo-attributes/BFO-Attributes-DLC/wiki/Process-Aggregate)
 * process boundary
 * processual content
 * spatiotemporal region
