@@ -33,7 +33,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [process boundary](https://github.com/bfo-attributes/BFO-Attributes-DLC/wiki/Process-Boundary)
 * [processual content](/bfo-attributes/BFO-Attributes-DLC/wiki/Processual-Content)
 * [spatiotemporal region](/bfo-attributes/BFO-Attributes-DLC/wiki/Spatiotemporal-Region)
-* connected spatiotemporal region
+* [connected spatiotemporal region](/bfo-attributes/BFO-Attributes-DLC/wiki/Connected-Spatiotemporal-Region)
 * spatiotemporal instant
 * spatiotemporal interval
 * scattered spatiotemporal region
