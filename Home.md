@@ -30,7 +30,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [fiat process part](/bfo-attributes/BFO-Attributes-DLC/wiki/Fiat-Process-Part)
 * [process](/bfo-attributes/BFO-Attributes-DLC/wiki/Process)
 * [process aggregate](/bfo-attributes/BFO-Attributes-DLC/wiki/Process-Aggregate)
-* process boundary
+* [process boundary](https://github.com/bfo-attributes/BFO-Attributes-DLC/wiki/Process-Boundary)
 * processual content
 * spatiotemporal region
 * connected spatiotemporal region
