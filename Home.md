@@ -28,7 +28,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [occurrent](/bfo-attributes/BFO-Attributes-DLC/wiki/Occurrent)
 * [processual entity](/bfo-attributes/BFO-Attributes-DLC/wiki/Processual-Entity)
 * [fiat process part](/bfo-attributes/BFO-Attributes-DLC/wiki/Fiat-Process-Part)
-* process
+* [process](/bfo-attributes/BFO-Attributes-DLC/wiki/Process)
 * process aggregate
 * process boundary
 * processual content
