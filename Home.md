@@ -23,7 +23,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [spatial region](/bfo-attributes/BFO-Attributes-DLC/wiki/Spatial-Region)
 * [one dimensional region](/bfo-attributes/BFO-Attributes-DLC/wiki/One-Dimensional-Region)
 * [two-dimensional region](/bfo-attributes/BFO-Attributes-DLC/wiki/Two-Dimensional-Spatial-Region)
-* three dimensional region
+* [three dimensional region](/bfo-attributes/BFO-Attributes-DLC/wiki/Three-Dimensional-Region)
 * zero dimensional region
 * [occurrent](/bfo-attributes/BFO-Attributes-DLC/wiki/Occurrent)
 * processual entity
