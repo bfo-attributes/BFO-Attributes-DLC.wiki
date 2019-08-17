@@ -27,7 +27,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [zero dimensional region](/bfo-attributes/BFO-Attributes-DLC/wiki/Zero-Dimensional-Region)
 * [occurrent](/bfo-attributes/BFO-Attributes-DLC/wiki/Occurrent)
 * [processual entity](/bfo-attributes/BFO-Attributes-DLC/wiki/Processual-Entity)
-* fiat process part
+* [fiat process part](/bfo-attributes/BFO-Attributes-DLC/wiki/Fiat-Process-Part)
 * process
 * process aggregate
 * process boundary
