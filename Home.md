@@ -21,7 +21,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [object boundary](/bfo-attributes/BFO-Attributes-DLC/wiki/Object-Boundary)
 * [site](/bfo-attributes/BFO-Attributes-DLC/wiki/Site)
 * [spatial region](/bfo-attributes/BFO-Attributes-DLC/wiki/Spatial-Region)
-* one dimensional region
+* [one dimensional region](/BFO-Attributes-DLC/wiki/One-Dimensional-Region)
 * [two-dimensional region](/bfo-attributes/BFO-Attributes-DLC/wiki/Two-Dimensional-Spatial-Region)
 * three dimensional region
 * zero dimensional region
