@@ -36,7 +36,7 @@ Welcome to the BFO-Attributes-DLC wiki!
 * [connected spatiotemporal region](/bfo-attributes/BFO-Attributes-DLC/wiki/Connected-Spatiotemporal-Region)
 * [spatiotemporal instant](/bfo-attributes/BFO-Attributes-DLC/wiki/Spatiotemporal-Instant)
 * [spatiotemporal interval](/bfo-attributes/BFO-Attributes-DLC/wiki/Spatiotemporal-Interval)
-* scattered spatiotemporal region
+* [scattered spatiotemporal region](/bfo-attributes/BFO-Attributes-DLC/wiki/Scattered-Spatiotemporal-Region)
 * [temporal region](/bfo-attributes/BFO-Attributes-DLC/wiki/Temporal-Region)
 * connected temporal region
 * temporal instant
