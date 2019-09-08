@@ -11,3 +11,8 @@ A realizable entity [snap:RealizableEntity] the manifestation of which is an ess
 * the function of a hammer to drive in nails
 * the digestive function of the stomach to nutriate the body
 ## Attributes
+* has -> design
+* partOf -> role
+* has -> input
+* has -> output
+* has -> process
