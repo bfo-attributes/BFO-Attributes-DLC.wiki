@@ -9,3 +9,4 @@ Boundaries are theoretically difficult entities to account for, however the intu
 * the surface of the interior of the stomach
 * the outer surface of a cell or cell wall
 ## Attributes
+* partOf -> object
