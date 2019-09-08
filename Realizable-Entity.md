@@ -9,3 +9,7 @@ If a realizable entity [snap:RealizableEntity] inheres in a continuant [snap:Con
 * the function of the reproductive organs
 * the role of being a doctor
 ## Attributes
+* has -> function
+* hasfunctional -> occurrence
+* has -> cause
+* has -> effect
