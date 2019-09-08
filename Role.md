@@ -10,3 +10,4 @@ A realizable entity [snap:RealizableEntity] the manifestation of which brings ab
 * the role of ingested matter in digestion
 * the role of a biological grandfather as legal guardian in the context of a system of laws
 ## Attributes
+* has -> function
