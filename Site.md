@@ -12,7 +12,7 @@ An instance of Site [snap:Site] is a mixture of independent continuant [snap:Ind
 * has -> cordinate system
 * has -> reference
 * has -> resolution
-* has -> tolorance
+* has -> tolerance
 * has -> temporal region
 * has -> spacial region
 * has -> spacial temporal region
