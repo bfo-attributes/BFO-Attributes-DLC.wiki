@@ -11,3 +11,6 @@ A continuant [snap:Continuant] that is a bearer of quality [snap:Quality] and re
 * the lawn and atmosphere in front of our building
 * a person
 ## Attributes
+* has -> quality
+* has -> realizable entity
+* partOf -> inhere
