@@ -10,4 +10,4 @@ A continuant [snap:Continuant] that inheres in or is borne by other entities. Ev
 * the color of a tomato
 * the mass of a cloud
 ## Attributes
-has_host??
+has -> bearer 
