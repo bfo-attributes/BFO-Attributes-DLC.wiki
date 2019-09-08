@@ -11,4 +11,4 @@ An entity [bfo:Entity] that exists in full at any time in which it exists at all
 * a person
 ## Attributes
 * has -> identity (name)
-* persists -> 
+* has -> continuity 
