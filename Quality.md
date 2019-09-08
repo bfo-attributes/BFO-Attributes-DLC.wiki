@@ -9,4 +9,4 @@ A specifically dependent continuant [snap:SpecificallyDependentContinuant] that 
 * the color of a tomato
 * the weight of a chimpanzee
 ## Attributes
-* hasEntity -> value (Is a Quality the predicate and object pair together? > tomato **-hasColor-> red**
+* hasEntity -> value (Is a Quality the predicate and object pair together? tomato **-hasColor-> red**)
