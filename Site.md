@@ -9,4 +9,4 @@ An instance of Site [snap:Site] is a mixture of independent continuant [snap:Ind
 * a particular room in a particular hospital
 ## Attributes
 * has -> spacial shape
-* has -> site
+* has -> reference
