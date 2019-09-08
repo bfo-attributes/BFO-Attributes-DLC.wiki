@@ -8,3 +8,9 @@ An independent continuant [snap:IndependentContinuant] that is spatially extende
 * a chair
 * a lung
 ## Attributes
+* has -> site
+* has -> mass
+* has -> color
+* has -> shape
+* has -> volume
+* has -> density
