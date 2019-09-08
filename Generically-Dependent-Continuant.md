@@ -4,3 +4,5 @@ A continuant [snap:Continuant] that is dependent on one or other independent con
 ### Examples
 * A certain PDF file that exists in different and in several hard drives
 ## Attributes
+* hasDependance -> independent continuant
+* has -> clone (other instances of Generically Dependent Continuant that are materially the same)
