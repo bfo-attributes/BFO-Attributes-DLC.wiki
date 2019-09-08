@@ -7,5 +7,7 @@ An independent continuant [snap:IndependentContinuant] that is part of an object
 * the lower right portion of a human torso
 * the east side of Saarbruecken
 ## Attributes
-* hasPart -> object boundary
-*
+* hasPart -> fiat object boundary
+* partOf -> object
+* has -> function
+* has -> designator 
