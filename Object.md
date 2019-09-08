@@ -14,3 +14,4 @@ An independent continuant [snap:IndependentContinuant] that is spatially extende
 * has -> shape
 * has -> volume
 * has -> density
+* has -> state
