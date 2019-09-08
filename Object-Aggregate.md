@@ -8,5 +8,5 @@ An independent continuant [snap:IndependentContinuant] that is a mereological su
 * the patients in a hospital
 * a heap of stones
 ## Attributes
-hasPart -> object
-has -> sum
+* hasPart -> object
+* has -> sum
