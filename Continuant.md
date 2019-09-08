@@ -10,3 +10,5 @@ An entity [bfo:Entity] that exists in full at any time in which it exists at all
 * the lawn and atmosphere in front of our building
 * a person
 ## Attributes
+* has -> identity (name)
+* persists -> 
