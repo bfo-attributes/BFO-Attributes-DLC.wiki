@@ -8,3 +8,6 @@ A realizable entity [snap:RealizableEntity] that essentially causes a specific p
 * the disposition of a patient with a weakened immune system to contract a disease
 * the disposition of vegetables to decay when not refrigerated
 ## Attributes
+* has -> cause
+* has -> effect
+* has -> dispositional occurrence
