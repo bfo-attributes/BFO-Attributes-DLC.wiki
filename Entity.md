@@ -8,6 +8,5 @@ An entity is anything that exists or has existed or will exist.
 * the Second World War
 * your body mass index
 ## Attributes
-has -> is_a
-
-Is a: Being
+* has -> is_a (Is a: Being)
+* has -> entity (has a property)
