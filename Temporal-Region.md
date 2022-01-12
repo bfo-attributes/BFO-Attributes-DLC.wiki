@@ -8,3 +8,5 @@ _An instance of temporal region [span:TemporalRegion] is a part of time. All par
 * the duration of a surgical procedure
 * the moment of death
 ## Attributes
+* (temporal region)-HAS->(reference frame)
+* (temporal region)-HAS->(temporal region)?
