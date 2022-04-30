@@ -8,6 +8,12 @@ If a realizable entity [snap:RealizableEntity] inheres in a continuant [snap:Con
 * the disposition of blood to coagulate
 * the function of the reproductive organs
 * the role of being a doctor
+## Axiom
+To say that b is a realizable entity is to say that b is a specifically dependent continuant that inheres in some independent continuant which is not a spatial region and is of a type instances of which are realized in processes of a correlated type. (axiom label in BFO2 Reference: [058-002])
+
+All realizable dependent continuants have independent continuants that are not spatial regions as their bearers.
+
+(forall (x) (if (RealizableEntity x) (and (SpecificallyDependentContinuant x) (exists (y) (and (IndependentContinuant y) (not (SpatialRegion y)) (inheresIn x y))))))
 ## Attributes
 * has -> function
 * hasfunctional -> occurrence
