@@ -9,5 +9,8 @@ A realizable entity [snap:RealizableEntity] the manifestation of which brings ab
 * the role of a chemical compound in an experiment
 * the role of ingested matter in digestion
 * the role of a biological grandfather as legal guardian in the context of a system of laws
+## Axioms 
+b is a role means: b is a realizable entity & b exists because there is some single bearer that is in some special physical, social, or institutional set of circumstances in which this bearer does not have to be& b is not such that, if it ceases to exist, then the physical make-up of the bearer is thereby changed. (axiom label in BFO2 Reference: [061-001])
+(forall (x) (if (Role x) (RealizableEntity x)))
 ## Attributes
 * has -> function
