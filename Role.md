@@ -14,5 +14,5 @@ b is a role means: b is a realizable entity & b exists because there is some sin
 (forall (x) (if (Role x) (RealizableEntity x)))
 ## Attributes
 * role -has-> function
-* bearer -has-> role
+* role -has-> bearer
 * role -has-> circumstance???
