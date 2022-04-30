@@ -15,6 +15,7 @@ All realizable dependent continuants have independent continuants that are not s
 
 (forall (x) (if (RealizableEntity x) (and (SpecificallyDependentContinuant x) (exists (y) (and (IndependentContinuant y) (not (SpatialRegion y)) (inheresIn x y))))))
 ## Attributes
+* Realizable Entity -HAS-> independent continuants (why not just say material entity?)
 * has -> function
 * hasfunctional -> occurrence
 * has -> cause
